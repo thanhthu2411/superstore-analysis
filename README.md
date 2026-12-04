@@ -15,7 +15,7 @@ Steps to build and/or run the software:
 1. Download or clone this repository, and make sure the dataset (`train.csv`) is in the same folder as the notebook.
 2. (Optional) Create and activate a virtual environment: `python -m venv venv`
 3. Install the libraries: `pip install pandas matplotlib jupyter`
-4. Open the notebook `[your notebook name].ipynb` in VS Code (with the Jupyter extension) or Jupyter Notebook.
+4. Open the notebook `superstore.ipynb` in VS Code (with the Jupyter extension) or Jupyter Notebook.
 
 Instructions for using the software:
 
@@ -28,12 +28,11 @@ Instructions for using the software:
 
 To recreate the development environment, you need the following software and/or libraries with the specified versions:
 
-* Python [your version, e.g. 3.12]
-* pandas [your version]
-* matplotlib [your version]
+* Python [3.12]
+* pandas [3.1.1]
+* matplotlib [3.11.2]
 * Jupyter Notebook, or VS Code with the Jupyter extension
 
-(Run `pip show pandas matplotlib` to see your versions.)
 
 ## Useful Websites to Learn More
 
